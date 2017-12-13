@@ -1,4 +1,4 @@
-1. Tutorial
+== Tutorial
 非常好的Tutorial：https://docs.angularjs.org/tutorial
 
 首先需要准备环境：https://docs.angularjs.org/tutorial/#environment-setup
@@ -6,9 +6,18 @@
 
 我使用Atom，以下载的源码目录作为project根目录，可以看到所有文件。用git checkout切换不同步骤，Atom中能够即时体现。
 
-2. 学习网站
+
+== 学习网站
 简单介绍的学习网站：http://www.learn-angular.org/
 1) 包含最基本的概念介绍：MVC -- scope，template，controller
+
+
+== 参考资源
+
+* Developer Guide: https://docs.angularjs.org/guide，介绍了所有的概念
+* API Reference: https://docs.angularjs.org/api，分为多个Modules，需要在html文件中包含需要的Modules
+
+
 
 
 
